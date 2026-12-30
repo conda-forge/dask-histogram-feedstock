@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dask-histogram
-  version: "2026.2.0"
+  version: "2026.12.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/dask_histogram/dask_histogram-${{ version }}.tar.gz
-  sha256: 76ea6ab994feaeaf13e2966be32f3cc493aa9d8e69f6fe14b6063c145bd3a58e
+  sha256: 19e171657e865ce1ce568869986612101e9be57aeb4c8e249691d21855c9df5c
 
 build:
   number: 0
